@@ -1,1 +1,1 @@
-Welcome to the CSH DJ wiki!
+Welcome to the CSH DJ wiki! Click on a page to the right.
